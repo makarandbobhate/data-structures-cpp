@@ -1,15 +1,15 @@
 <div align="center">
 
-# 🏛️ Data Structures in C++
-### Practical Laboratory Portfolio & Implementation Log
+# 🏛️ Data Structures & Algorithms in C++
+### Practical Laboratory Portfolio & Coursework Repository
 
 [![Language](https://img.shields.io/badge/Language-C%2B%2B17%20%2F%20C%2B%2B20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://en.cppreference.com/)
 [![Standard](https://img.shields.io/badge/Standard-ISO%2FIEC%2014882-blue?style=for-the-badge)](https://isocpp.org/)
 [![Compiler](https://img.shields.io/badge/Compiler-GCC%20%7C%20Clang%20%7C%20MSVC-orange?style=for-the-badge)](https://gcc.gnu.org/)
-[![Platform](https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=for-the-badge)](https://github.com/makarandbobhate/data-structures-cpp)
+[![Programs](https://img.shields.io/badge/Programs-22%20Implementations-2ea44f?style=for-the-badge)](https://github.com/makarandbobhate/data-structures-cpp)
 
 <p align="center">
-  A structured, modular laboratory repository illustrating fundamental-to-advanced paradigms of <b>Data Structures & Algorithms (DSA)</b> in modern C++, focusing on memory layout efficiency, asymptotic complexity analysis, and clean algorithmic architecture.
+  A comprehensive, self-contained C++ repository covering core <b>Data Structures & Algorithms (DSA)</b> laboratory practicals and real-world case study assignments — spanning arrays, searching, sorting, stacks, queues, recursion, linked lists, trees, and hash tables.
 </p>
 
 </div>
@@ -30,130 +30,138 @@
 
 ---
 
-## 🎯 Curriculum Objectives & Competencies
+## 🎯 Curriculum Objectives & Core Paradigms
 
-This laboratory suite targets mastery over foundational computational structures and algorithmic problem-solving paradigms:
-* **Linear Data Structures:** Memory layout, contiguous indexing, and pointer structures across 1D/2D Arrays, Singly/Doubly Linked Lists, Stacks (LIFO), and Queues (FIFO).
-* **Searching Algorithms:** Systematic element lookup comparing sequential search ($O(n)$) against divide-and-conquer logarithmic binary search ($O(\log n)$).
-* **Sorting Techniques:** Algorithmic stability, in-place exchanges, and divide-and-conquer partition strategies (Bubble, Insertion, Selection, Merge, and Quick Sort).
-* **Non-Linear Hierarchies & Hashing:** Tree traversals (Inorder, Preorder, Postorder), Binary Search Trees (BST), and Hash Tables with collision resolution (Chaining).
-* **Asymptotic Complexity:** Rigorous evaluation of Time and Auxiliary Space complexities across Best, Average, and Worst-case runtime regimes.
+* **Linear Data Structures:** Contiguous memory indexing and dynamic node allocation across Arrays, Singly Linked Lists, Stacks (LIFO), and Queues (FIFO).
+* **Searching & Sorting:** Sequential lookup ($O(n)$), logarithmic Binary Search ($O(\log n)$), and in-place comparison sorting (Bubble Sort in ascending and descending order).
+* **Recursion & Menu-Driven Systems:** Recursive control flow and interactive console applications for library, student, restaurant, and banking workflows.
+* **Non-Linear Hierarchies:** Hierarchical modeling using Binary Trees (Preorder traversal) and ordered indexing with Binary Search Trees (Inorder traversal).
+* **Hashing & Collision Resolution:** Fast $O(1)$ average-case key lookup combined with dynamic Linked Lists and Separate Chaining for hospital and e-commerce inventory management.
 
 ---
 
-## 📑 Lab Practicals Index
+## 🧪 Lab Practicals
 
-| Practical | Core DSA Paradigm | Problem Statement & Specification | Code Source | Output |
+| # | Core DSA Paradigm | Problem Statement & Specification | Time Complexity | Source File |
 | :---: | :--- | :--- | :---: | :---: |
-| **01** | **Linear Search** | **Sequential Array Lookup:** Sequential element lookup in a 1D array with match flag, target index retrieval, and boundary termination. | [`linear_search.cpp`](./linear_search.cpp) | [📸 View](./outputs/linear_search.png) |
-| **02** | **Binary Search** | **Logarithmic Divide & Conquer:** Search on a sorted array using pointer bounding (`low`, `mid`, `high`) achieving $O(\log n)$ complexity. | [`binary_search.cpp`](./binary_search.cpp) | [📸 View](./outputs/binary_search.png) |
-| **03** | **Stack (Array)** | **Stack Implementation using Array:** Fixed-size LIFO buffer with push, pop, peek, and display operations, including overflow and underflow detection. | [`stack_using_array.cpp`](./stack_using_array.cpp) | [📸 View](./outputs/stack_using_array.png) |
-| **04** | **Stack (Linked List)** | **Stack Implementation using Linked List:** Dynamic LIFO structure using singly linked nodes with menu-driven push, pop, peek, and display operations. | [`linked_list.cpp`](./linked_list.cpp) | — |
+| **01** | **Linear Search** | Sequential element lookup in a 1D array with match flag and position reporting. | $O(n)$ | [`linear_search.cpp`](./linear_search.cpp) |
+| **02** | **Binary Search** | Logarithmic search on a sorted array using `low`, `mid`, and `high` pointers. | $O(\log n)$ | [`binary_search.cpp`](./binary_search.cpp) |
+| **03** | **Stack (Array)** | Fixed-capacity LIFO stack supporting `push`, `pop`, `peek`, and `display` with overflow/underflow checks. | $O(1)$ per op | [`stack_using_array.cpp`](./stack_using_array.cpp) |
+| **04** | **Stack (Linked List)** | Dynamic LIFO stack using singly linked nodes with menu-driven `push`, `pop`, `peek`, and `display`. | $O(1)$ per op | [`linked_list.cpp`](./linked_list.cpp) |
 
 ---
 
-## 📚 Coursework Assignments Index
+## 📚 Coursework Assignments & Case Studies
 
 ### Unit I — Arrays, Searching & Sorting
 
-| # | System / Module | Part & Problem Specification | Code Source |
-| :---: | :--- | :--- | :---: |
-| **01** | **Smart Library Book Management** | **Part 1:** Store and display Book IDs and titles of 3 library books. | [`library_part1_store_display.cpp`](./assignments/unit-1/library_part1_store_display.cpp) |
-| **02** | **Smart Library Book Management** | **Part 2:** Store 5 Book IDs in an array and search for a target Book ID. | [`library_part2_search_book.cpp`](./assignments/unit-1/library_part2_search_book.cpp) |
-| **03** | **Smart Library Book Management** | **Part 3:** Arrange 5 Book IDs in ascending order using Bubble Sort. | [`library_part3_sort_books.cpp`](./assignments/unit-1/library_part3_sort_books.cpp) |
-| **04** | **Smart Library Book Management** | **Part 4:** Menu-driven library system (Add, Display, Search, Exit). | [`library_part4_library_menu.cpp`](./assignments/unit-1/library_part4_library_menu.cpp) |
-| **05** | **Student Performance & Ranking** | **Part 1:** Store and display Roll Numbers of 5 students. | [`student_part1_store_roll_numbers.cpp`](./assignments/unit-1/student_part1_store_roll_numbers.cpp) |
-| **06** | **Student Performance & Ranking** | **Part 2:** Store 5 student Roll Numbers and search for a given Roll Number. | [`student_part2_search_roll_number.cpp`](./assignments/unit-1/student_part2_search_roll_number.cpp) |
-| **07** | **Student Performance & Ranking** | **Part 3:** Rank 5 students from highest to lowest marks (descending Bubble Sort). | [`student_part3_sort_marks.cpp`](./assignments/unit-1/student_part3_sort_marks.cpp) |
-| **08** | **Student Performance & Ranking** | **Part 4:** Menu-driven student record system (Add Roll & Marks, Display, Search, Exit). | [`student_part4_student_menu.cpp`](./assignments/unit-1/student_part4_student_menu.cpp) |
+| # | Case Study System | Part | Problem Specification | Source File |
+| :---: | :--- | :---: | :--- | :---: |
+| **01** | **Smart Library Book Management** | Part 1 | Store and display the Book IDs and titles of 3 library books. | [`library_part1_store_display.cpp`](./library_part1_store_display.cpp) |
+| **02** | **Smart Library Book Management** | Part 2 | Store 5 Book IDs in an array and search for a target Book ID. | [`library_part2_search_book.cpp`](./library_part2_search_book.cpp) |
+| **03** | **Smart Library Book Management** | Part 3 | Store 5 Book IDs and sort them in ascending order using Bubble Sort. | [`library_part3_sort_books.cpp`](./library_part3_sort_books.cpp) |
+| **04** | **Smart Library Book Management** | Part 4 | Menu-driven library system to add, display, and search Book IDs. | [`library_part4_library_menu.cpp`](./library_part4_library_menu.cpp) |
+| **05** | **Student Performance & Ranking** | Part 1 | Store and display the Roll Numbers of 5 students. | [`student_part1_store_roll_numbers.cpp`](./student_part1_store_roll_numbers.cpp) |
+| **06** | **Student Performance & Ranking** | Part 2 | Search for a given student Roll Number in an array of 5 students. | [`student_part2_search_roll_number.cpp`](./student_part2_search_roll_number.cpp) |
+| **07** | **Student Performance & Ranking** | Part 3 | Sort 5 student marks in descending order to display rankings from highest to lowest. | [`student_part3_sort_marks.cpp`](./student_part3_sort_marks.cpp) |
+| **08** | **Student Performance & Ranking** | Part 4 | Menu-driven student system to add Roll Number & Marks, display records, and search by Roll Number. | [`student_part4_student_menu.cpp`](./student_part4_student_menu.cpp) |
 
 ### Unit II — Queues, Stacks & Recursion
 
-| # | System / Module | Part & Problem Specification | Code Source |
-| :---: | :--- | :--- | :---: |
-| **09** | **Smart Restaurant Order Management** | **Part 1:** Store 5 customer order numbers in a FIFO Queue and process sequentially. | [`restaurant_part1_order_queue.cpp`](./assignments/unit-2/restaurant_part1_order_queue.cpp) |
-| **10** | **Smart Restaurant Order Management** | **Part 2:** Store 5 cancelled orders in a LIFO Stack and display from most recent. | [`restaurant_part2_cancelled_stack.cpp`](./assignments/unit-2/restaurant_part2_cancelled_stack.cpp) |
-| **11** | **Smart Restaurant Order Management** | **Part 3:** Recursive restaurant menu selection until user chooses Exit. | [`restaurant_part3_recursive_menu.cpp`](./assignments/unit-2/restaurant_part3_recursive_menu.cpp) |
-| **12** | **Bank Token Management** | **Part 1:** Store 5 customer token numbers in a Queue and serve in arrival order. | [`bank_part1_token_queue.cpp`](./assignments/unit-2/bank_part1_token_queue.cpp) |
-| **13** | **Bank Token Management** | **Part 2:** Store 5 served tokens in a Stack and display service history (most recent first). | [`bank_part2_service_history_stack.cpp`](./assignments/unit-2/bank_part2_service_history_stack.cpp) |
-| **14** | **Bank Token Management** | **Part 3:** Menu-driven bank token queue system (Issue Token, Display Waiting, Serve, Exit). | [`bank_part3_token_menu.cpp`](./assignments/unit-2/bank_part3_token_menu.cpp) |
+| # | Case Study System | Part | Problem Specification | Source File |
+| :---: | :--- | :---: | :--- | :---: |
+| **09** | **Smart Restaurant Order System** | Part 1 | Store 5 customer order numbers in a FIFO Queue and process them in arrival order. | [`restaurant_part1_order_queue.cpp`](./restaurant_part1_order_queue.cpp) |
+| **10** | **Smart Restaurant Order System** | Part 2 | Store 5 cancelled order numbers in a LIFO Stack and display starting from the most recent cancellation. | [`restaurant_part2_cancelled_stack.cpp`](./restaurant_part2_cancelled_stack.cpp) |
+| **11** | **Smart Restaurant Order System** | Part 3 | Display a restaurant menu repeatedly using recursion until the user selects Exit. | [`restaurant_part3_recursive_menu.cpp`](./restaurant_part3_recursive_menu.cpp) |
+| **12** | **Bank Token Management System** | Part 1 | Store 5 customer token numbers in a FIFO Queue and serve customers in arrival order. | [`bank_part1_token_queue.cpp`](./bank_part1_token_queue.cpp) |
+| **13** | **Bank Token Management System** | Part 2 | Store 5 served customer tokens in a LIFO Stack and display service history from most recent. | [`bank_part2_service_history_stack.cpp`](./bank_part2_service_history_stack.cpp) |
+| **14** | **Bank Token Management System** | Part 3 | Menu-driven bank token queue to issue tokens, display waiting customers, and serve tokens. | [`bank_part3_token_menu.cpp`](./bank_part3_token_menu.cpp) |
 
 ### Trees — Binary Tree & Binary Search Tree (BST)
 
-| # | System / Module | Problem Specification | Code Source |
-| :---: | :--- | :--- | :---: |
-| **15** | **Folder Management System** | Hierarchical folder tree using Binary Tree with **Preorder Traversal** and recursive search. | [`folder_management_binary_tree.cpp`](./assignments/trees/folder_management_binary_tree.cpp) |
-| **16** | **File Management System** | Alphabetical file organization using **Binary Search Tree (BST)** with **Inorder Traversal** and search. | [`file_management_bst.cpp`](./assignments/trees/file_management_bst.cpp) |
+| # | Case Study System | Data Structure | Problem Specification | Source File |
+| :---: | :--- | :---: | :--- | :---: |
+| **15** | **Folder Management System** | Binary Tree | Model hierarchical folders & subfolders, display via **Preorder Traversal**, and search for a folder. | [`folder_management_binary_tree.cpp`](./folder_management_binary_tree.cpp) |
+| **16** | **File Management System** | Binary Search Tree | Insert file names, display alphabetically using **Inorder Traversal**, and search for a target file. | [`file_management_bst.cpp`](./file_management_bst.cpp) |
 
-### Linked List & Hashing — Case Studies
+### Linked Lists & Hashing — Hybrid Case Studies
 
-| # | System / Module | Problem Specification | Code Source |
-| :---: | :--- | :--- | :---: |
-| **17** | **Smart Hospital Patient Record System** | Dynamic patient records using **Linked List** and fast ID lookup via **Hash Table with Chaining**. | [`hospital_patient_management.cpp`](./assignments/linked-list-hashing/hospital_patient_management.cpp) |
-| **18** | **E-Commerce Product Catalog & Inventory** | Full CRUD product inventory using **Linked List** and **Hash Table with Chaining** (Add, Search, Update, Remove, Display). | [`ecommerce_product_inventory.cpp`](./assignments/linked-list-hashing/ecommerce_product_inventory.cpp) |
+| # | Case Study System | Data Structures | Problem Specification | Source File |
+| :---: | :--- | :---: | :--- | :---: |
+| **17** | **Smart Hospital Patient Record System** | Linked List + Hash Table (Chaining) | Register patients dynamically, prevent duplicate IDs, display all records, and retrieve patients by ID in $O(1)$ average time. | [`hospital_patient_management.cpp`](./hospital_patient_management.cpp) |
+| **18** | **E-Commerce Product Catalog & Inventory** | Linked List + Hash Table (Chaining) | Full CRUD inventory system to add, search, update, remove, and display products using dynamic chaining. | [`ecommerce_product_inventory.cpp`](./ecommerce_product_inventory.cpp) |
 
 ---
 
 ## 🛠️ Build & Execution Instructions
 
-All practical and assignment files are self-contained and require standard ISO C++ compilation.
+Every `.cpp` file in the root directory is standalone and compiles cleanly with any standard C++17 compiler.
 
 ### Prerequisites
-* **Compiler:** `g++` (MinGW-w64 on Windows or native GCC on Linux/macOS) / `clang++` / `MSVC (cl.exe)`
+* **Compiler:** `g++` (MinGW-w64 / GCC), `clang++`, or `MSVC (cl.exe)`
 * **Terminal:** PowerShell, Command Prompt, or Bash
 
-### Compilation Command
+### Compile & Run
 
 ```bash
 # General syntax
-g++ -std=c++17 -Wall -Wextra "<path/to/filename>.cpp" -o output
+g++ -std=c++17 -Wall -Wextra <filename>.cpp -o app
 
-# Windows execution
-./output.exe
+# Run on Windows
+./app.exe
 
-# Linux/macOS execution
-./output
+# Run on Linux / macOS
+./app
+```
+
+#### Quick Examples
+
+```bash
+# Compile & run Binary Search (Lab Practical 02)
+g++ -std=c++17 binary_search.cpp -o binary_search && ./binary_search
+
+# Compile & run Hospital Patient Management (Linked List + Hash Table)
+g++ -std=c++17 hospital_patient_management.cpp -o hospital && ./hospital
+
+# Compile & run E-Commerce Inventory System (Linked List + Hash Table)
+g++ -std=c++17 ecommerce_product_inventory.cpp -o inventory && ./inventory
 ```
 
 ---
 
-## 📁 Repository Directory Structure
+## 📁 Repository Structure
 
 ```text
-data-structure/
-├── .gitignore                                         # Ignores build artifacts, executables (.exe, .o), and IDE configs
-├── README.md                                          # Comprehensive documentation, practicals & assignments index
-├── linear_search.cpp                                  # Practical 1: Linear Search Algorithm
-├── binary_search.cpp                                  # Practical 2: Binary Search Algorithm
-├── stack_using_array.cpp                              # Practical 3: Stack Implementation using Array
-├── linked_list.cpp                                    # Practical 4: Stack Implementation using Linked List
-├── assignments/
-│   ├── unit-1/                                        # Arrays, Searching & Sorting
-│   │   ├── library_part1_store_display.cpp
-│   │   ├── library_part2_search_book.cpp
-│   │   ├── library_part3_sort_books.cpp
-│   │   ├── library_part4_library_menu.cpp
-│   │   ├── student_part1_store_roll_numbers.cpp
-│   │   ├── student_part2_search_roll_number.cpp
-│   │   ├── student_part3_sort_marks.cpp
-│   │   └── student_part4_student_menu.cpp
-│   ├── unit-2/                                        # Queues, Stacks & Recursion
-│   │   ├── restaurant_part1_order_queue.cpp
-│   │   ├── restaurant_part2_cancelled_stack.cpp
-│   │   ├── restaurant_part3_recursive_menu.cpp
-│   │   ├── bank_part1_token_queue.cpp
-│   │   ├── bank_part2_service_history_stack.cpp
-│   │   └── bank_part3_token_menu.cpp
-│   ├── trees/                                         # Binary Tree & Binary Search Tree
-│   │   ├── folder_management_binary_tree.cpp
-│   │   └── file_management_bst.cpp
-│   └── linked-list-hashing/                           # Linked List & Hash Table Case Studies
-│       ├── hospital_patient_management.cpp
-│       └── ecommerce_product_inventory.cpp
-└── outputs/                                           # Terminal output screenshots
-    ├── linear_search.png
-    ├── binary_search.png
-    └── stack_using_array.png
+data-structures-cpp/
+├── .gitignore                             # Excludes compiled binaries (.exe, .o, .obj) and local IDE configs
+├── README.md                              # Project documentation, practicals & assignments directory
+│
+├── linear_search.cpp                      # Practical 01: Linear Search using 1D Array
+├── binary_search.cpp                      # Practical 02: Binary Search on Sorted Array
+├── stack_using_array.cpp                  # Practical 03: Stack Implementation using Array
+├── linked_list.cpp                        # Practical 04: Stack Implementation using Linked List
+│
+├── library_part1_store_display.cpp        # Unit I  : Smart Library - Store & Display Books
+├── library_part2_search_book.cpp          # Unit I  : Smart Library - Search Book ID
+├── library_part3_sort_books.cpp           # Unit I  : Smart Library - Sort Book IDs (Bubble Sort)
+├── library_part4_library_menu.cpp         # Unit I  : Smart Library - Menu-Driven System
+├── student_part1_store_roll_numbers.cpp   # Unit I  : Student System - Store & Display Roll Numbers
+├── student_part2_search_roll_number.cpp   # Unit I  : Student System - Search Roll Number
+├── student_part3_sort_marks.cpp           # Unit I  : Student System - Rank Marks Descending
+├── student_part4_student_menu.cpp         # Unit I  : Student System - Menu-Driven Records
+│
+├── restaurant_part1_order_queue.cpp       # Unit II : Smart Restaurant - Order Queue (FIFO)
+├── restaurant_part2_cancelled_stack.cpp   # Unit II : Smart Restaurant - Cancelled Orders Stack (LIFO)
+├── restaurant_part3_recursive_menu.cpp    # Unit II : Smart Restaurant - Recursive Menu
+├── bank_part1_token_queue.cpp             # Unit II : Bank Token System - Customer Queue (FIFO)
+├── bank_part2_service_history_stack.cpp   # Unit II : Bank Token System - Service History Stack (LIFO)
+├── bank_part3_token_menu.cpp              # Unit II : Bank Token System - Menu-Driven Queue
+│
+├── folder_management_binary_tree.cpp      # Trees   : Folder Hierarchy using Binary Tree (Preorder)
+├── file_management_bst.cpp                # Trees   : Alphabetical File System using BST (Inorder)
+│
+├── hospital_patient_management.cpp        # Hashing : Hospital Patient System (Linked List + Hash Table)
+└── ecommerce_product_inventory.cpp        # Hashing : E-Commerce Inventory (Linked List + Hash Table)
 ```
 
 ---
@@ -161,6 +169,6 @@ data-structure/
 <div align="center">
 
 Developed & maintained by **[Makarand Bobhate](https://github.com/makarandbobhate)**<br>
-<sub>Released for academic reference and software engineering practice.</sub>
+<sub>MIT ADT University • School of AI • Data Structures & Algorithms</sub>
 
 </div>

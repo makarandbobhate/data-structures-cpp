@@ -1,4 +1,4 @@
-// assignments/linked-list-hashing/ecommerce_product_inventory.cpp
+﻿// ecommerce_product_inventory.cpp
 // E-Commerce Product Catalog & Inventory System (Linked List & Hash Table with Chaining)
 #include <iostream>
 #include <string>
