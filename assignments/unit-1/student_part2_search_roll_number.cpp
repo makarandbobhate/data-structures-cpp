@@ -1,0 +1,39 @@
+// assignments/unit-1/student_part2_search_roll_number.cpp
+// Student Performance & Ranking Management System - Part 2: Search for a Roll Number
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int rollNo[5];
+    int searchRoll;
+
+    cout << "Enter Roll Numbers of 5 students:\n";
+    for (int i = 0; i < 5; i++)
+    {
+        cin >> rollNo[i];
+    }
+
+    cout << "\nEnter Roll Number to search: ";
+    cin >> searchRoll;
+
+    bool found = false;
+    for (int i = 0; i < 5; i++)
+    {
+        if (rollNo[i] == searchRoll)
+        {
+            found = true;
+        }
+    }
+
+    if (found)
+    {
+        cout << "Student Found!";
+    }
+    else
+    {
+        cout << "Student Not Found!";
+    }
+
+    return 0;
+}
